@@ -1,0 +1,38 @@
+
+<h1>Dashboard</h1>
+
+<form method="POST">
+    {% if not active %}
+        <button>Clock In</button>
+    {% else %}
+        <button>Clock Out</button>
+    {% endif %}
+</form>
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Welcome, {{ name }}!</h1>
+    <p>Status: Logged In</p>
+    
+    <a href="/clock_in">
+        <button style="padding: 20px; background-color: green; color: white;">CLOCK IN NOW</button>
+    </a>
+
+    <br><br>
+    <a href="/logout">Logout</a>
+</body>
+</html>
+<h2>Your Logs</h2>
+<ul>
+{% for log in logs %}
+    <li>{{ log[2] }} → {{ log[3] }}</li>
+{% endfor %}
+</ul>
+
+<hr>
+<h3>Admin Actions</h3>
+<a href="/export_csv">
+    <button style="padding: 10px; background-color: blue; color: white; cursor: pointer;">
+        Export Attendance CSV
+    </button>
+</a>

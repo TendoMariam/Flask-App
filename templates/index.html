@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Flask App</title>
+</head>
+<body>
+    <h1>Welcome to My Flask App 🚀</h1>
+    <p>This is my first web application.</p>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Form</title>
+</head>
+<body>
+    <h1>Employee Attendance App</h1>
+
+    <form method="POST">
+        <input type="text" name="name" placeholder="Enter Your name" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2>{{ message }}</h2>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+<body>
+    <h1>Home Page</h1>
+
+    <a href="/about">Go to About Page</a>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TODO App</title>
+</head>
+<body>
+    <h1>Attendance Tracker 📝</h1>
+
+    <form method="POST">
+        <input type="text" name="task" placeholder="Enter a task" required>
+        <button type="submit">Add</button>
+    </form>
+
+    <ul>
+        {% for task in tasks %}
+            <li>
+                {{ task }}
+                <a href="/delete/{{ loop.index0 }}">❌</a>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
